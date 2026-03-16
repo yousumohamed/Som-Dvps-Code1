@@ -4,7 +4,7 @@
 
 This creates the fast, optimized version.
 
-1. **Run:**
+1. **Run this bat in the folder:**
    ```cmd
    build_release.bat
    ```
